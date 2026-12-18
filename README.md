@@ -33,5 +33,7 @@ src/
 - Use the pills above the phone to jump to any question or the thank-you page; "Replay" re-runs the display delay.
 
 ## Deployment
-Vercel/Netlify: build command `npm run build`, output directory `dist`.
-Live link: _add your deployed URL here_
+Live link: [https://surveybuilder-lac.vercel.app](https://surveybuilder-lac.vercel.app/)
+github link: https://github.com/itsShikhamaurya21/Survey_Builder
+
+
