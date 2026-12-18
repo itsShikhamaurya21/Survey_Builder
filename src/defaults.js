@@ -12,7 +12,7 @@ export const defaults = {
   content: {
     questions: [newQuestion(1)],
     thankYouEnabled: true,
-    thankYou: { media: null, title: 'Thank you!', subtitle: 'Your feedback helps us improve.', ctaText: 'Visit our site', redirect: 'url', url: 'https://example.com' },
+    thankYou: { media: null, title: 'Thank you!', subtitle: 'Your feedback helps us improve.', ctaText: 'Done', redirect: 'close', url: '' },
   },
   styles: {
     appearance: { bg: '#fffdf8', tl: 22, tr: 22, bl: 22, br: 22, delay: 0, backdropColor: '#0c0a09', backdropOpacity: 0.55 },
