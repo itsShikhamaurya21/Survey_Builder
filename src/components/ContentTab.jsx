@@ -20,9 +20,35 @@ export default function ContentTab({ cfg, update }) {
     e.target.value = ''
   }
   return (<>
-    <Section title="Introduction page" open>
-      <Field label="Number of survey pages"><input className={`${inp} w-24`} type="number" min="1" max="20" value={c.questions.length} onChange={(e) => setPages(Number(e.target.value))} /></Field>
-    </Section>
+ 
+<Section title="Introduction page" open>
+  <Field label="Number of survey pages">
+    <div className="flex items-center gap-3">
+      <button
+        type="button"
+        disabled={c.questions.length <= 1}
+        onClick={() => setPages(c.questions.length - 1)}
+        className="grid size-9 place-items-center rounded-lg border border-indigo-200 bg-white text-lg font-bold text-indigo-600 transition hover:bg-indigo-50 disabled:cursor-not-allowed disabled:opacity-40"
+      >
+        −
+      </button>
+
+      <span className="min-w-8 text-center text-base font-bold text-slate-800">
+        {c.questions.length}
+      </span>
+
+      <button
+        type="button"
+        disabled={c.questions.length >= 20}
+        onClick={() => setPages(c.questions.length + 1)}
+        className="grid size-9 place-items-center rounded-lg bg-indigo-600 text-lg font-bold text-white shadow-md shadow-indigo-200 transition hover:bg-indigo-700 disabled:cursor-not-allowed disabled:opacity-40"
+      >
+        +
+      </button>
+    </div>
+  </Field>
+</Section>
+
     {c.questions.map((q, i) => (
       <Section key={q.id} title={`Question ${i + 1}`}>
         <Field label="Title"><Control value={q.title} onChange={(v) => upQ(i, { title: v })} /></Field>
